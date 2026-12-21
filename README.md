@@ -52,7 +52,7 @@
 <img src="https://raw.githubusercontent.com/Maurya-03/Maurya-03/main/assets/div-skills.svg" width="100%" alt="tech arsenal" />
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Maurya-03/Maurya-03/main/assets/skills.svg" width="100%" alt="skills constellation" />
+<img src="./assets/skills.svg" width="100%" alt="tech arsenal periodic table" />
 </div>
 
 <details>
@@ -91,11 +91,11 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Maurya-03&bg_color=0D0A1F&color=67E8F9&line=A855F7&point=F1F5F9&area=true&area_color=3B82F6&hide_border=true" width="97%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Maurya-03&bg_color=0D0A1F&color=67E8F9&line=A855F7&point=F1F5F9&area=true&area_color=3B82F6&hide_border=true" width="97%"/>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Maurya-03&theme=algolia&no-frame=true&column=7&margin-w=8&margin-h=8&title=Commits,Stars,Repositories,Followers,PullRequest,Issues,Experience" width="97%"/>
+<img src="https://trophy.ryglcloud.net/?username=Maurya-03&theme=algolia&no-frame=true&column=7&margin-w=8&margin-h=8&title=Commits,Stars,Repositories,Followers,PullRequest,Issues,Experience" width="97%"/>
 
 </div>
 
